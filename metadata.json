@@ -1,0 +1,5 @@
+{
+  "name": "Personal Mission Builder",
+  "description": "An interactive tool for students to discover their purpose through Commitment, Competence, and Opportunity, synthesizing these into a powerful personal mission statement using Gemini AI.",
+  "requestFramePermissions": []
+}
